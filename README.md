@@ -9,14 +9,7 @@
 ## Day 01 - Variables and Data Types
 
 ### Topics Learned
-- let and const
-- String
-- Number
-- Boolean
-- Null
-- Undefined
-- Arrays
-- Objects
+.js
 
 ## Day 02 - Operators
 
@@ -33,13 +26,50 @@
 - Comparing values
 - Using logical conditions
 
-## Day 02 - Operators
+# Day 03 - Conditional Statements
+
+## Topics Learned
+
+- `if` statement
+- `if...else` statement
+- `if...else if...else`
+- Nested if statements
+- `switch` statement
+- `break` statement
+- Ternary operator (`? :`)
+
+
+# Day 04 - Loops
+
+## Topics Learned
+
+- `for` loop
+- `while` loop
+- `do...while` loop
+- `break` statement
+- `continue` statement
+- `for...of` loop
+- Looping through arrays
+
+# Day 05 - Functions
+
+## Topics Learned
+
+- Function declarations
+- Function parameters
+- Function arguments
+- Return statements
+- Default parameters
+- Function expressions
+- Arrow functions
+- Reusable functions
+
 ## Progress
 
 - [x] Variables and Data Types
 - [x] Operators
-- [ ] Conditions
-- [ ] Loops
-- [ ] Functions
+- [x] Conditions
+- [x] Loops
+- [x] Functions
 - [ ] Arrays
 - [ ] Objects
